@@ -1,0 +1,5 @@
+data/cache/*.json
+data/watchlist.json
+node_modules/
+
+  echo 'AAAAAAAAAAAAAAAAAAAAAN4m7gEAAAAAYbX77EGBRvjogs3%2FRsNiQIGAyek%3D7mPSIR3PVMpis7XAhi9VPNJmZu902cOUMCRnUsds73HKGro3F4' >> ~/.config/env/global.env

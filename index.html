@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Josh's Follower Analysis</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      color: #111827;
+      background: #FAFAF8;
+      line-height: 1.7;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    header {
+      padding: 64px 0 48px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      line-height: 1.2;
+      color: #111827;
+    }
+
+    .profiles-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      padding-bottom: 64px;
+    }
+
+    .profile-card {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 8px 16px;
+      padding: 16px 18px;
+      background: #fff;
+      border: 1px solid #E5E7EB;
+      border-radius: 10px;
+      transition: border-color 0.15s;
+    }
+
+    .profile-card:hover {
+      border-color: #D1D5DB;
+    }
+
+    .profile-handle {
+      font-weight: 600;
+      font-size: 0.95rem;
+      color: #111827;
+    }
+
+    .profile-handle a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .profile-handle a:hover {
+      text-decoration: underline;
+    }
+
+    .profile-followers {
+      font-size: 0.8rem;
+      color: #9CA3AF;
+      text-align: right;
+      white-space: nowrap;
+      align-self: center;
+    }
+
+    .profile-bio {
+      grid-column: 1 / -1;
+      font-size: 0.85rem;
+      color: #6B7280;
+      line-height: 1.5;
+    }
+
+    .next-steps {
+      background: #FFF7ED;
+      border: 1px solid #FDBA74;
+      border-radius: 12px;
+      padding: 24px;
+      margin-bottom: 32px;
+    }
+
+    .next-steps h2 {
+      font-size: 0.85rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #C2410C;
+      margin-bottom: 12px;
+    }
+
+    .next-steps .target {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: #111827;
+      margin-bottom: 8px;
+    }
+
+    .next-steps .target a {
+      color: #C2410C;
+      text-decoration: none;
+    }
+
+    .next-steps .target a:hover {
+      text-decoration: underline;
+    }
+
+    .next-steps ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .next-steps li {
+      font-size: 0.85rem;
+      color: #6B7280;
+      line-height: 1.6;
+      padding-left: 16px;
+      position: relative;
+    }
+
+    .next-steps li::before {
+      content: '→';
+      position: absolute;
+      left: 0;
+      color: #FDBA74;
+    }
+
+@media (max-width: 640px) {
+      header {
+        padding: 40px 0 32px;
+      }
+
+      header h1 {
+        font-size: 1.5rem;
+      }
+
+      .profile-card {
+        padding: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <h1>Josh's Follower Analysis</h1>
+    </header>
+
+    <div class="next-steps">
+      <h2>Next Steps</h2>
+      <div class="target">Priority outreach: <a href="https://x.com/mlmanapat" target="_blank" rel="noopener">@mlmanapat</a></div>
+      <ul>
+        <li>Previously at Notion &mdash; an FRC portfolio company</li>
+        <li>Caveat: May not have direct contact with Josh Kopelman</li>
+        <li>Action: Reach out directly via X or mutual connections</li>
+      </ul>
+    </div>
+
+    <div class="profiles-grid">
+
+      <div class="profile-card">
+        <div class="profile-handle"><a href="https://x.com/onwrd_" target="_blank" rel="noopener">@onwrd_</a></div>
+        <div class="profile-followers">13.4K followers</div>
+        <div class="profile-bio">Building something new. Passionately curious. Prev @quovo (acq. by @plaid)</div>
+      </div>
+
+      <div class="profile-card">
+        <div class="profile-handle"><a href="https://x.com/kurtisjlin" target="_blank" rel="noopener">@kurtisjlin</a></div>
+        <div class="profile-followers">3.9K followers</div>
+        <div class="profile-bio">Working on something new. Formerly founder/CEO @pinwheelapi ($0 to $500M).</div>
+      </div>
+
+      <div class="profile-card">
+        <div class="profile-handle"><a href="https://x.com/FDavidsonT" target="_blank" rel="noopener">@FDavidsonT</a></div>
+        <div class="profile-followers">3.2K followers</div>
+        <div class="profile-bio">Co-founder and former CEO of Sonder. Now working on new ideas.</div>
+      </div>
+
+      <div class="profile-card">
+        <div class="profile-handle"><a href="https://x.com/npinto" target="_blank" rel="noopener">@npinto</a></div>
+        <div class="profile-followers">3K followers</div>
+        <div class="profile-bio">Stealth (Safe/Decentralized AI). Prev: Private AI @ Perceptio (acq by Apple)</div>
+      </div>
+
+      <div class="profile-card">
+        <div class="profile-handle"><a href="https://x.com/mlmanapat" target="_blank" rel="noopener">@mlmanapat</a></div>
+        <div class="profile-followers">2.7K followers</div>
+        <div class="profile-bio">Working on something new. Formerly @NotionHQ, @Stripe, and @Google.</div>
+      </div>
+
+      <div class="profile-card">
+        <div class="profile-handle"><a href="https://x.com/matthewjmandel" target="_blank" rel="noopener">@matthewjmandel</a></div>
+        <div class="profile-followers">2.3K followers</div>
+        <div class="profile-bio">starting something new | ordinary reasoning rendered persistent</div>
+      </div>
+
+      <div class="profile-card">
+        <div class="profile-handle"><a href="https://x.com/wmorein" target="_blank" rel="noopener">@wmorein</a></div>
+        <div class="profile-followers">1.8K followers</div>
+        <div class="profile-bio">Starting something new, for people managers. Previously Head of Product at Fifty.</div>
+      </div>
+
+      <div class="profile-card">
+        <div class="profile-handle"><a href="https://x.com/dilipsrajan" target="_blank" rel="noopener">@dilipsrajan</a></div>
+        <div class="profile-followers">1.3K followers</div>
+        <div class="profile-bio">founder at new stealth co / previously cofounded jumpcut (acq), led product for&hellip;</div>
+      </div>
+
+      <div class="profile-card">
+        <div class="profile-handle"><a href="https://x.com/Tuviae" target="_blank" rel="noopener">@Tuviae</a></div>
+        <div class="profile-followers">1.2K followers</div>
+        <div class="profile-bio">Building something new. AI, visuals. Previously built startups &amp; organizations&hellip;</div>
+      </div>
+
+      <div class="profile-card">
+        <div class="profile-handle"><a href="https://x.com/tauebel" target="_blank" rel="noopener">@tauebel</a></div>
+        <div class="profile-followers">1.1K followers</div>
+        <div class="profile-bio">Building something new. Prev founder @getcommande (acq by @dropbox).</div>
+      </div>
+
+      <div class="profile-card">
+        <div class="profile-handle"><a href="https://x.com/phillipHbh" target="_blank" rel="noopener">@phillipHbh</a></div>
+        <div class="profile-followers">926 followers</div>
+        <div class="profile-bio">Sold 2 businesses. Working on something new.</div>
+      </div>
+
+      <div class="profile-card">
+        <div class="profile-handle"><a href="https://x.com/MSheheryarI" target="_blank" rel="noopener">@MSheheryarI</a></div>
+        <div class="profile-followers">507 followers</div>
+        <div class="profile-bio">Building in Stealth | Ex @MetalRaise &amp; @airlift_tech | Aerospace Engineer</div>
+      </div>
+
+      <div class="profile-card">
+        <div class="profile-handle"><a href="https://x.com/chelya" target="_blank" rel="noopener">@chelya</a></div>
+        <div class="profile-followers">466 followers</div>
+        <div class="profile-bio">Building something new | Board Member &amp; ex-CTO @ppl_ai. Founder and ex-CTO of @S&hellip;</div>
+      </div>
+
+      <div class="profile-card">
+        <div class="profile-handle"><a href="https://x.com/alongubkin" target="_blank" rel="noopener">@alongubkin</a></div>
+        <div class="profile-followers">326 followers</div>
+        <div class="profile-bio">building something new | prev co-founder @aporiaai (acq. by @coralogix)</div>
+      </div>
+
+      <div class="profile-card">
+        <div class="profile-handle"><a href="https://x.com/bcanonizado2" target="_blank" rel="noopener">@bcanonizado2</a></div>
+        <div class="profile-followers">77 followers</div>
+        <div class="profile-bio">US Army 82nd Airborne Infantry Division | Founder @ AI Stealth | previously at K&hellip;</div>
+      </div>
+
+      <div class="profile-card">
+        <div class="profile-handle"><a href="https://x.com/lanpaje" target="_blank" rel="noopener">@lanpaje</a></div>
+        <div class="profile-followers">3.4K followers</div>
+        <div class="profile-bio">views not my own. prev co-founder @streamclubhq (acq @muxhq)</div>
+      </div>
+
+      <div class="profile-card">
+        <div class="profile-handle"><a href="https://x.com/jamesruben" target="_blank" rel="noopener">@jamesruben</a></div>
+        <div class="profile-followers">2K followers</div>
+        <div class="profile-bio">NewCo in AI Design Agents. prev: Founder/CEO @playhellosaurus (YCS20, acq)</div>
+      </div>
+
+      <div class="profile-card">
+        <div class="profile-handle"><a href="https://x.com/ianblu1" target="_blank" rel="noopener">@ianblu1</a></div>
+        <div class="profile-followers">447 followers</div>
+        <div class="profile-bio">Always building a new thing. Previously Cofounder/CEO @liferaftco (acquired).</div>
+      </div>
+
+      <div class="profile-card">
+        <div class="profile-handle"><a href="https://x.com/elieseid" target="_blank" rel="noopener">@elieseid</a></div>
+        <div class="profile-followers">1.8K followers</div>
+        <div class="profile-bio">Builder. Previously: CEO Tinder, CEO OkCupid, Founder/CEO of Epana and Oyster.</div>
+      </div>
+
+      <div class="profile-card">
+        <div class="profile-handle"><a href="https://x.com/camplejohn" target="_blank" rel="noopener">@camplejohn</a></div>
+        <div class="profile-followers">1.6K followers</div>
+        <div class="profile-bio">Repeat startup CEO and Founder. Lover of wine and watersports. Dad.</div>
+      </div>
+
+      <div class="profile-card">
+        <div class="profile-handle"><a href="https://x.com/jeffmarrazzo" target="_blank" rel="noopener">@jeffmarrazzo</a></div>
+        <div class="profile-followers">1.5K followers</div>
+        <div class="profile-bio">Co-founder and former CEO of @Spark_tx, passionate about gene therapy.</div>
+      </div>
+
+      <div class="profile-card">
+        <div class="profile-handle"><a href="https://x.com/erickoger" target="_blank" rel="noopener">@erickoger</a></div>
+        <div class="profile-followers">629 followers</div>
+        <div class="profile-bio">Free man; searching. Fmr ceo/founder.</div>
+      </div>
+
+      <div class="profile-card">
+        <div class="profile-handle"><a href="https://x.com/brendanjcahill" target="_blank" rel="noopener">@brendanjcahill</a></div>
+        <div class="profile-followers">554 followers</div>
+        <div class="profile-bio">CEO/Entrepreneur. Priors: Founder @prhlabs, CEO @yonderapp, @wharton, @bcg.</div>
+      </div>
+
+      <div class="profile-card">
+        <div class="profile-handle"><a href="https://x.com/apoorva_mehta" target="_blank" rel="noopener">@apoorva_mehta</a></div>
+        <div class="profile-followers">54.7K followers</div>
+        <div class="profile-bio">Previously: Founder/CEO @ Instacart</div>
+      </div>
+
+      <div class="profile-card">
+        <div class="profile-handle"><a href="https://x.com/zsims" target="_blank" rel="noopener">@zsims</a></div>
+        <div class="profile-followers">16.7K followers</div>
+        <div class="profile-bio">exploring what's next. angel investor. former co-founder and ceo of @codecademy</div>
+      </div>
+
+      <div class="profile-card">
+        <div class="profile-handle"><a href="https://x.com/jaredsimon" target="_blank" rel="noopener">@jaredsimon</a></div>
+        <div class="profile-followers">1.4K followers</div>
+        <div class="profile-bio">Working on new things. Prev: co-founder, COO at HotelTonight, President at Curai.</div>
+      </div>
+
+      <div class="profile-card">
+        <div class="profile-handle"><a href="https://x.com/jneshg" target="_blank" rel="noopener">@jneshg</a></div>
+        <div class="profile-followers">224 followers</div>
+        <div class="profile-bio">exploring ideas, prev: co-founder @getlaurel, products @goog</div>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+</html>

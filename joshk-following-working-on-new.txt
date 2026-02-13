@@ -1,0 +1,544 @@
+================================================================================
+Josh Kopelman Following — People Likely Working on Something New
+================================================================================
+
+Total profiles analyzed: 6,040
+Total matches (after human review): 102
+
+  Tier 1 — Explicit Signals (building/working on something new, stealth): 18
+  Tier 2 — Post-Acquisition (founded acquired company, likely starting fresh): 19
+  Tier 3 — Early-Stage Startup Founder (recent YC, pre-launch, low followers): 43
+  Tier 4 — In Transition (former exec/founder, exploring): 22
+
+--------------------------------------------------------------------------------
+
+## TIER 1: Explicit Signals (building/working on something new, stealth)
+   (18 profiles)
+
+  @onwrd_ (13.4K followers)
+    Bio: Building something new. Passionately curious. Prev @quovo (acq. by @plaid)
+    Why: bio says "building something new"
+    Review note: Explicitly building something new post-acquisition (Quovo acquired by Plaid). Classic transition profile.
+
+  @kurtisjlin (3.9K followers)
+    Bio: Working on something new. Formerly founder/CEO @pinwheelapi ($0 to $500M).
+    Why: bio says "working on something new"
+    Review note: Former founder/CEO of Pinwheel, now explicitly working on something new. Strong signal.
+
+  @wileycerilli (3.4K followers)
+    Bio: CEO of Stealth Startup in home services, Co-CEO @GoodUncleFoods, Venture Partner
+    Why: mentions stealth (likely stealth startup)
+    Review note: CEO of a stealth startup in home services. Also has Venture Partner role, but the primary activity is building a new stealth company.
+
+  @FDavidsonT (3.2K followers)
+    Bio: Co-founder and former CEO of Sonder. Now working on new ideas.
+    Why: bio says "working on new ideas"
+    Review note: Former CEO of Sonder (public company), now explicitly working on new ideas. Post-exit transition.
+
+  @npinto (3.0K followers)
+    Bio: Stealth (Safe/Decentralized AI). Prev: Private AI @ Perceptio (acq by Apple), Sc
+    Why: mentions stealth (likely stealth startup)
+    Review note: Working on a stealth startup in Safe/Decentralized AI. Previous exit to Apple. Genuine new venture.
+
+  @mlmanapat (2.7K followers)
+    Bio: Working on something new. Formerly @NotionHQ, @Stripe, and @Google.
+    Why: bio says "working on something new"
+    Review note: Explicitly working on something new after leaving Notion, Stripe, Google. Strong pedigree, clear transition.
+
+  @ugurkaner (2.5K followers)
+    Bio: Building something new. Founder @collectivefin. Former @Udemy, MBX (YC W14).
+    Why: bio says "building something new"
+    Review note: Explicitly building something new. Has a named venture @collectivefin. Repeat founder with YC background.
+
+  @matthewjmandel (2.3K followers)
+    Bio: starting something new | ordinary reasoning rendered persistent
+    Why: bio says "starting something new"
+    Review note: Explicitly starting something new. Cryptic tagline suggests early-stage ideation.
+
+  @wmorein (1.8K followers)
+    Bio: Starting something new, for people managers. Previously Head of Product at Fifty
+    Why: bio says "starting something new"
+    Review note: Starting something new targeted at people managers. Former Head of Product. Clear new venture.
+
+  @dilipsrajan (1.3K followers)
+    Bio: founder at new stealth co / previously cofounded jumpcut (acq), led product for
+    Why: mentions stealth (likely stealth startup);new stealth company
+    Review note: Explicitly founder at new stealth co. Previous exit (Jumpcut acquired). Clear new venture.
+
+  @Tuviae (1.2K followers)
+    Bio: Building something new. AI, visuals. Previously built startups & organizations f
+    Why: bio says "building something new"
+    Review note: Explicitly building something new in AI/visuals. Previous startup experience.
+
+  @tauebel (1.1K followers)
+    Bio: Building something new. Prev founder @getcommande (acq by @dropbox). enjoy poker
+    Why: bio says "building something new"
+    Review note: Building something new post-acquisition (Commande acquired by Dropbox). Repeat founder in transition.
+
+  @phillipHbh (926 followers)
+    Bio: Sold 2 businesses. Working on something new.
+    Why: bio says "working on something new"
+    Review note: Serial entrepreneur (2 exits), explicitly working on something new.
+
+  @MSheheryarI (507 followers)
+    Bio: Building in Stealth | Ex @MetalRaise & @airlift_tech | Aerospace Engineer | Past
+    Why: mentions stealth (likely stealth startup)
+    Review note: Building in stealth. Former startup experience at MetalRaise and Airlift. Genuine new venture.
+
+  @chelya (466 followers)
+    Bio: Building something new | Board Member & ex-CTO @ppl_ai. Founder and ex-CTO of @S
+    Why: bio says "building something new"
+    Review note: Explicitly building something new. Former CTO with founding experience. In transition.
+
+  @alongubkin (326 followers)
+    Bio: building something new | prev co-founder @aporiaai (acq. by @coralogix)
+    Why: bio says "building something new"
+    Review note: Building something new post-acquisition (Aporia AI acquired by Coralogix). Clear transition.
+
+  @KyleTalcott (277 followers)
+    Bio: Building something new @uplifthelps. Prior @cityblockhealth, early @Clover_Healt
+    Why: bio says "building something new"
+    Review note: Building something new at @uplifthelps. Named company, healthcare background. Genuine new venture.
+
+  @bcanonizado2 (77 followers)
+    Bio: US Army 82nd Airborne Infantry Division | Founder @ AI Stealth | previously at K
+    Why: mentions stealth (likely stealth startup)
+    Review note: Founder at AI Stealth. Military background pivoting to AI startup. Genuine new venture.
+
+--------------------------------------------------------------------------------
+
+## TIER 2: Post-Acquisition (founded acquired company, likely starting fresh)
+   (19 profiles)
+
+  @hmason (119.9K followers)
+    Bio: Co-Founder of @PlayHiddenDoor. Formerly Founder of @FastForwardLabs (acquired by
+    Why: founded a company that was acquired;no clear current employer post-acquisition (likely in transition)
+    Review note: Co-Founder of Hidden Door - this appears to be a newer startup she is actively building post-acquisition of FastForwardLabs. Genuine new company.
+
+  @TaraViswanathan (23.0K followers)
+    Bio: Building @unltdindustries. prev: Founder & CEO Rupa Health (exit: 2024), @sta
+    Why: founded a company that was acquired;appears to be working on something new post-acquisition
+    Review note: Actively building @unltdindustries after exiting Rupa Health in 2024. Named new company, clear post-exit new venture.
+
+  @henrikberggren (5.2K followers)
+    Bio: Founder & builder. Founder of https://t.co/JOO63wijVV (acq @carbonhealth) and @r
+    Why: founded a company that was acquired;no clear current employer post-acquisition (likely in transition)
+    Review note: Describes self as 'Founder & builder' with a previous exit to Carbon Health. The truncated bio references another venture (@r...). The 'builder' identity plus post-acquisition status suggests actively working on something new.
+
+  @ayushmenon_ (3.6K followers)
+    Bio: founder @averahq | prev founder @ katana (acq'd) | cs + stats @harvard
+    Why: founded a company that was acquired;no clear current employer post-acquisition (likely in transition)
+    Review note: Currently founder @averahq — actively building something new post-acquisition of previous company Katana.
+
+  @euwyn (3.5K followers)
+    Bio: founder spin (@ridespin, acq'd @ford), yc
+    Why: founded a company that was acquired;no clear current employer post-acquisition (likely in transition)
+    Review note: Post-acquisition founder (Spin acquired by Ford). No current employer listed — likely in transition or exploring next venture.
+
+  @lanpaje (3.4K followers)
+    Bio: views not my own. prev co-founder @streamclubhq (acq @muxhq)
+    Why: founded a company that was acquired;no clear current employer post-acquisition (likely in transition)
+    Review note: Post-acquisition founder, no current role listed. 'prev co-founder' suggests they left and may be working on something new.
+
+  @jamesruben (2.0K followers)
+    Bio: NewCo in AI Design Agents prev: Founder/CEO @playhellosaurus (YCS20, acq), produ
+    Why: founded a company that was acquired;no clear current employer post-acquisition (likely in transition)
+    Review note: Explicitly states 'NewCo in AI Design Agents' — actively building something new post-acquisition. Strong signal.
+
+  @thejo (1.7K followers)
+    Bio: Founder at Airbase (acq. by Paylocity) and Automatic (acq. by SiriusXM)
+    Why: founded a company that was acquired;no clear current employer post-acquisition (likely in transition)
+    Review note: Two acquired companies (Airbase, Automatic), no current role listed. Likely in post-acquisition transition or exploring next venture.
+
+  @Lindon_Gao (1.4K followers)
+    Bio: Cofounder & CEO @DynaRobotics, Instacart VPE, Caper AI ($350m exit)
+    Why: founded a company that was acquired;no clear current employer post-acquisition (likely in transition)
+    Review note: Currently Cofounder & CEO @DynaRobotics — actively building a new robotics company after Caper AI exit. Strong signal.
+
+  @joeteplow (1.2K followers)
+    Bio: founder @GoRebelMail (acquired by @Salesforce) do good with me @goodtoday @ycomb
+    Why: founded a company that was acquired;no clear current employer post-acquisition (likely in transition)
+    Review note: Post-acquisition of RebelMail (Salesforce), appears to be working on @goodtoday — a new venture. YC mentioned.
+
+  @tvykruta (978 followers)
+    Bio: Founder of EvolutionIQ "one of the first sizable vertical AI exits". Acquired fo
+    Why: founded a company that was acquired;no clear current employer post-acquisition (likely in transition)
+    Review note: Founder of EvolutionIQ (acquired). No current employer listed — recent exit, likely in post-acquisition transition.
+
+  @mnvsevak (861 followers)
+    Bio: Founder @novitasholdings, prev. founder @memorahealth (acq. by Commure), alum @y
+    Why: founded a company that was acquired;no clear current employer post-acquisition (likely in transition)
+    Review note: Currently Founder @novitasholdings — actively building something new after Memora Health acquisition. Strong signal.
+
+  @rvfrankel (749 followers)
+    Bio: Founder of Workup, former CEO/founder @TASLapp and @Verbalize_It (acquired in 20
+    Why: founded a company that was acquired;no clear current employer post-acquisition (likely in transition)
+    Review note: Currently Founder of Workup — actively building a new company post-acquisition of Verbalize_It.
+
+  @dackboor (474 followers)
+    Bio: Current: Stargate builder Past: Founder/CEO@RightHook (Acquired, Spectris), Owl-
+    Why: founded a company that was acquired;no clear current employer post-acquisition (likely in transition)
+    Review note: Bio says 'Current: Stargate builder' — actively working on something new (Stargate/AI infrastructure) after RightHook acquisition.
+
+  @ianblu1 (447 followers)
+    Bio: Always building a new thing. Previously Cofounder/CEO @liferaftco (acquired), @C
+    Why: founded a company that was acquired;appears to be working on something new post-acquisition
+    Review note: 'Always building a new thing' with previous acquisition — signals active transition to next venture.
+
+  @jakebolling (351 followers)
+    Bio: Founder/CEO of Scotch | Former founder of Skupos (acq)
+    Why: founded a company that was acquired;no clear current employer post-acquisition (likely in transition)
+    Review note: Currently Founder/CEO of Scotch — actively building a new company after Skupos exit. Clear signal.
+
+  @rooly (198 followers)
+    Bio: Co-founder @OwnID, @Gigya Acquired by @SAP
+    Why: founded a company that was acquired;no clear current employer post-acquisition (likely in transition)
+    Review note: Co-founder @OwnID — appears to be actively building a new identity/auth company after Gigya was acquired by SAP.
+
+  @eroltoker (193 followers)
+    Bio: Founder @truly_co , Ex-InviteMedia (acq'd by Google), making sense of sales thro
+    Why: founded a company that was acquired;no clear current employer post-acquisition (likely in transition)
+    Review note: Currently Founder @truly_co — actively building a new company after InviteMedia acquisition by Google.
+
+  @dyaffe (143 followers)
+    Bio: Founder of https://t.co/bIcz7CbBby | Previously founded Arbor (acq @LiveRamp) &
+    Why: founded a company that was acquired;no clear current employer post-acquisition (likely in transition)
+    Review note: Currently 'Founder of [new company via link]' — actively building something new after Arbor acquisition by LiveRamp.
+
+--------------------------------------------------------------------------------
+
+## TIER 3: Early-Stage Startup Founder (recent YC, pre-launch, low followers)
+   (43 profiles)
+
+  @kobyjconrad (9.6K followers)
+    Bio: CEO & Founder @SunflowerSober YC F25 / SR004 the Sobriety Platform for the fu
+    Why: recent YC batch (2024-2026)
+    Review note: CEO & Founder @SunflowerSober, YC F25 — clearly building a new startup in a recent YC batch.
+
+  @peggy_wang (5.9K followers)
+    Bio: founder and ceo @digipals_app (yc f25) | ex-cofounder @ego_ai_ (YC W24) | ex-AI
+    Why: recent YC batch (2024-2026)
+    Review note: Founder and CEO @digipals_app (YC F25) — actively building a new startup in a current YC batch.
+
+  @MikeMaherPHL (1.9K followers)
+    Bio: Former Naval Officer | Startup Real Estate Entrepreneur | Co-Founder, CEO at @Ne
+    Why: founder/CEO with only 1.9K followers (likely early-stage)
+    Review note: Co-Founder, CEO at what appears to be a startup. Real estate entrepreneur post-military — fits the transition/new venture profile.
+
+  @elieseid (1.8K followers)
+    Bio: Builder. Previously: CEO Tinder, CEO OkCupid, Founder/CEO of Epana and Oyster et
+    Why: founder/CEO with only 1.8K followers (likely early-stage)
+    Review note: Bio says 'Builder. Previously: CEO Tinder, CEO OkCupid' — all roles listed as previous. Currently appears to be in transition or building something new.
+
+  @ericfrenkiel (1.7K followers)
+    Bio: Founder and CEO at @pomelocard, modernizing international money movement. Previo
+    Why: founder/CEO with only 1.7K followers (likely early-stage)
+    Review note: Pomelo is a genuine early-stage fintech startup (raised $35M Series A). Eric is actively building as founder/CEO.
+
+  @TravisBogard (1.6K followers)
+    Bio: Listen, Learn, & Be Better Every Day. Founder & CEO of @carbonvoiceapp. Previous
+    Why: founder/CEO with only 1.6K followers (likely early-stage)
+    Review note: Carbon Voice is a genuine early-stage startup (async voice messaging + AI). Travis is actively building as founder/CEO.
+
+  @camplejohn (1.6K followers)
+    Bio: Repeat startup CEO and Founder. Lover of wine and watersports. Dad. Tweets are m
+    Why: founder/CEO with only 1.6K followers (likely early-stage)
+    Review note: Doug Camplejohn is founder/CEO of Airspeed, a relatively new startup (founded 2021) building employee engagement tools. Serial entrepreneur with prior exits.
+
+  @bharatvasan (1.5K followers)
+    Bio: ceo/cofounder @intangibleai , prev VC @tpboard. Serial entrepreneur (2x exits).
+    Why: founder/CEO with only 1.5K followers (likely early-stage)
+    Review note: Intangible AI is a genuine early-stage startup (raised $4M seed in 2025 from a16z). Bharat is co-founder actively building a spatial intelligence AI platform.
+
+  @MitchGordonGo (1.5K followers)
+    Bio: CEO/ founder @VertoEducation. Dedicated to transforming #HigherEd. Curious, alwa
+    Why: founder/CEO with only 1.5K followers (likely early-stage)
+    Review note: Verto Education is a growing education startup (founded 2018, $6.3M raised). Still early-stage and actively scaling with largest cohort ever in 2025.
+
+  @jeffmarrazzo (1.5K followers)
+    Bio: Co-founder and former CEO of @Spark_tx, passionate about gene therapy enabling c
+    Why: founder/CEO with only 1.5K followers (likely early-stage)
+    Review note: Post-acquisition founder (Spark Therapeutics sold to Roche for $4.8B). Left CEO role in 2022 and is in transition -- advising, mentoring, and exploring next steps. Fits 'post-acquisition fresh start' criteria.
+
+  @alexa_grabell (1.4K followers)
+    Bio: Co-Founder & CEO @getpocus
+    Why: founder/CEO with only 1.4K followers (likely early-stage)
+    Review note: Pocus is a genuine early-stage AI-powered sales prospecting startup. Alexa is actively building as co-founder and CEO.
+
+  @aaronwh (1.3K followers)
+    Bio: Founder CEO Gallant - stem cell therapy for pets. Founder CEO DogVacay (now Rove
+    Why: founder/CEO with only 1.3K followers (likely early-stage)
+    Review note: Gallant is a relatively small, early-stage pet health startup (stem cell banking for dogs). Aaron is a serial founder actively building this company.
+
+  @aricaroline (1.3K followers)
+    Bio: CEO/Co-founder @weave_bio, Former CAO @Sloan_Kettering. Torah, science, emergenc
+    Why: founder/CEO with only 1.3K followers (likely early-stage)
+    Review note: Weave Bio is a genuine early-stage AI biotech startup. Raised $20M Series A in Oct 2025. Ari is actively building as CEO/co-founder.
+
+  @stephpstrong (1.3K followers)
+    Bio: Founder & CEO @bouldercare 🏩 On a mission to get SUD care to everyone who wants
+    Why: founder/CEO with only 1.3K followers (likely early-stage)
+    Review note: Boulder Care is a growing health-tech startup focused on substance use disorder treatment ($85M total funding). Still actively building and expanding.
+
+  @hagestev (1.3K followers)
+    Bio: Founder/CEO at Neon Blue | ai agents for growth Prev. founded and grew @drop t
+    Why: founder/CEO with only 1.3K followers (likely early-stage)
+    Review note: Neon Blue is a genuinely new startup (AI agents for growth/experimentation). Steve is a post-exit founder (grew Drop to $100M+) now building something new.
+
+  @johnclarkemills (1.2K followers)
+    Bio: Cofounder & CEO @WatchDutyApp, @Zenput Cofounder, restorer of https://t.co/XE2bG
+    Why: founder/CEO with only 1.2K followers (likely early-stage)
+    Review note: Watch Duty is a high-impact nonprofit wildfire tracking app that grew to 1M+ users. John is actively building as co-founder/CEO.
+
+  @thatnatanya (1.0K followers)
+    Bio: Founder & CEO of @naza_beauty Specializing in the care and keeping of coily, ki
+    Why: founder/CEO with only 1.0K followers (likely early-stage)
+    Review note: Naza Beauty is a genuine early-stage startup. Natanya is actively building a beauty brand and salon experience for underserved communities.
+
+  @JLNY (1.0K followers)
+    Bio: Founder @getCartHappy | Previously: founder and CEO of @ADstruc and @PJXMedia.
+    Why: founder/CEO with only 1.0K followers (likely early-stage)
+    Review note: CartHappy is a genuinely new AI-powered startup (agentic commerce for grocery shopping). John Laramie is actively building after his previous venture ADstruc was acquired by Vistar Media.
+
+  @iliap (945 followers)
+    Bio: CEO & Co-Founder, @bandplatform. Co-Founder @blueapron
+    Why: founder/CEO with only 945 followers (likely early-stage)
+    Review note: Band is a genuine new startup (smart operating system for B2B trade). Ilia is a post-exit founder (co-founded Blue Apron) actively building something new.
+
+  @ldelbeccaro (901 followers)
+    Bio: #BLM • Cofounder & CEO @SoraDotCo • formerly engineering @FirstRound & @Mixpanel
+    Why: founder/CEO with only 901 followers (likely early-stage)
+    Review note: Sora is a genuine startup building HR automation software (raised $14M Series A). Laura is actively building as co-founder and CEO.
+
+  @Stu_Land (888 followers)
+    Bio: Building technology to protect the things we love from fire.  Founder + CEO @sen
+    Why: founder/CEO with only 888 followers (likely early-stage)
+    Review note: Stu Landesberg is founder/CEO of Seneca, a new wildfire-fighting drone startup that raised $60M. Post-exit founder (Grove Collaborative went public) actively building something new.
+
+  @bryanburkhart (866 followers)
+    Bio: Founder & CEO, Worksmith
+    Why: founder/CEO with only 866 followers (likely early-stage)
+    Review note: Worksmith is a small, actively growing startup ($6.4M revenue, ~35 employees). Bryan is founder and CEO, still building.
+
+  @mahimachawlaa (852 followers)
+    Bio: CEO & Co-founder @meet_cocoon | previously product @square
+    Why: founder/CEO with only 852 followers (likely early-stage)
+    Review note: Cocoon is a genuine startup building leave management software (raised $26M total). Mahima is actively building as CEO and co-founder.
+
+  @inscitekjeff (830 followers)
+    Bio: Founder & CEO Reframe Technologies, Inc. New Yorker in London. Former COO of Sta
+    Why: founder/CEO with only 830 followers (likely early-stage)
+    Review note: Reframe Technologies is a genuine early-stage startup (raised $5M seed in 2024). Jeff is a post-exit founder (former COO of Stack Overflow, sold for $1.8B) actively building something new.
+
+  @KelseyMellard (789 followers)
+    Bio: Founder & CEO of @trustsitka. Kansas-raised.
+    Why: founder/CEO with only 789 followers (likely early-stage)
+    Review note: Sitka is a genuine startup building virtual specialty care consultation (raised $14M Series A). Kelsey is actively building as founder and CEO.
+
+  @erickoger (629 followers)
+    Bio: Free man; searching. Fmr ceo/founder of https://t.co/wuoIkWh3t4
+    Why: founder/CEO with only 629 followers (likely early-stage)
+    Review note: Former co-founder of ModCloth (acquired). Bio says 'Free man; searching' — genuinely in transition and looking for what's next. Classic post-exit searcher.
+
+  @brendanjcahill (554 followers)
+    Bio: CEO/Entrepreneur.  Priors: Founder @prhlabs, CEO @yonderapp, @wharton, @bcg, @op
+    Why: founder/CEO with only 554 followers (likely early-stage)
+    Review note: Currently Fractional Chief Strategy Officer at a stealth AI startup. Previously founded PRH Labs and was CEO of Yonder (acquired). In active transition/building mode.
+
+  @borisbogatin (523 followers)
+    Bio: Co-Founder & CEO at Catio. Enabling companies to build world class cloud native
+    Why: founder/CEO with only 523 followers (likely early-stage)
+    Review note: Catio was founded in Dec 2022 and raised $7M total through a Seed round in March 2025. Genuinely early-stage startup building AI-powered cloud architecture tooling.
+
+  @jgynot (503 followers)
+    Bio: Co-Founder & CEO @ RenoFi, helping people turn their homes into ones they love.
+    Why: founder/CEO with only 503 followers (likely early-stage)
+    Review note: RenoFi is a growth-stage fintech startup (Series A $14M in 2022, backed by First Round Capital). Still relatively early-stage founder building a new category in renovation lending.
+
+  @ramu (431 followers)
+    Bio: Co-founder & CEO of zen.ra AI.
+    Why: founder/CEO with only 431 followers (likely early-stage)
+    Review note: zen.ra AI appears to be a very early-stage AI startup. Low followers and minimal web footprint suggest genuinely new venture.
+
+  @maishimadamd (429 followers)
+    Bio: Co-founder/CEO Mozu Health. We don't need more scribes; we need better intellige
+    Why: founder/CEO with only 429 followers (likely early-stage)
+    Review note: Mozu Health is a new AI-powered clinical intelligence startup for behavioral health. Early-stage founder (emergency medicine physician) building a new product.
+
+  @jakeserval (362 followers)
+    Bio: Founder & CEO @getserval - AI Agents for IT
+    Why: founder/CEO with only 362 followers (likely early-stage)
+    Review note: Serval is a hot AI startup founded in 2024, raised $127M total (Series B led by Sequoia), valued at $1B. Genuinely new and fast-growing — fits 'working on something new' perfectly.
+
+  @paulawgross (333 followers)
+    Bio: Co-Founder & CEO at @remoracarbon
+    Why: founder/CEO with only 333 followers (likely early-stage)
+    Review note: Remora is a YC-backed carbon capture startup with $117M raised (Series B from Valor Equity Partners). Still in growth phase building novel carbon capture technology for vehicles/rail.
+
+  @BrittonLangdon (231 followers)
+    Bio: Founder & CEO, BuildFactory | Passionate about Construction Tech and Dad Jokes
+    Why: founder/CEO with only 231 followers (likely early-stage)
+    Review note: BuildFactory is a new construction tech startup (launched recently, $3.5M raised). Britton previously sold MSUITE to Stanley Black & Decker in 2022. This is a post-acquisition fresh start.
+
+  @TomRomary (224 followers)
+    Bio: Co-Founder & CCO CoreChain; Founder & CEO Yapta; Ironman Triathlete, Recovering
+    Why: founder/CEO with only 224 followers (likely early-stage)
+    Review note: CoreChain Technologies was founded in 2022 — a new B2B payments startup built on blockchain. Previous company Yapta was acquired by Coupa in 2019. Post-acquisition new venture.
+
+  @shanelfields (221 followers)
+    Bio: Founder & CEO of @mdallyinc 911 Telehealth | Boardmember @techstars | Smart City
+    Why: founder/CEO with only 221 followers (likely early-stage)
+    Review note: MD Ally is a growing telehealth startup (founded 2018, raised $14M Series A in 2024). Still early-stage and actively building in a new category.
+
+  @transonn (202 followers)
+    Bio: CEO & Co-Founder @eigentx. Previously VP Eng + Head of Lab Automation @notablela
+    Why: founder/CEO with only 202 followers (likely early-stage)
+    Review note: Eigen Therapeutics emerged from stealth in 2022 with $7M seed funding from First Round Capital. Genuinely new biotech startup building priming therapies for cancer.
+
+  @gaarons (201 followers)
+    Bio: CEO & Co-founder at @fabricnano / @Forbes 30 under 30 / Biotech angel investor
+    Why: founder/CEO with only 201 followers (likely early-stage)
+    Review note: FabricNano is a London-based biotech startup (founded 2018, $12.5M Series A led by Atomico). Primarily a founder building cell-free biomanufacturing — angel investing is secondary.
+
+  @KevinCaldweII (91 followers)
+    Bio: CEO and Co-Founder @ Ossium Health
+    Why: founder/CEO with only 91 followers (likely early-stage)
+    Review note: Early-stage founder/CEO of Ossium Health, a health startup. Low follower count suggests genuinely early-stage.
+
+  @MeyerJosiah (37 followers)
+    Bio: CEO/co-founder @ HealthLeap. AGI is coming
+    Why: founder/CEO with only 37 followers (likely early-stage)
+    Review note: Early-stage founder/CEO of HealthLeap. Very low follower count, genuinely building something new.
+
+  @peteBoro (33 followers)
+    Bio: Founder/CEO of https://t.co/UrzwdtaUcV.
+    Why: founder/CEO with only 33 followers (likely early-stage)
+    Review note: Early-stage founder/CEO with very low follower count. Building something new.
+
+  @PaulSinger05 (29 followers)
+    Bio: CEO and Cofounder at FleetWorks
+    Why: founder/CEO with only 29 followers (likely early-stage)
+    Review note: Early-stage co-founder/CEO of FleetWorks. Very low follower count, clearly building something new.
+
+  @MitchellNikitin (12 followers)
+    Bio: Founder and CEO https://t.co/eQThljfzPL Buy Online Pickup Anywhere for online re
+    Why: founder/CEO with only 12 followers (likely early-stage)
+    Review note: Early-stage founder/CEO building a Buy Online Pickup Anywhere product. Extremely low follower count, genuinely early-stage.
+
+--------------------------------------------------------------------------------
+
+## TIER 4: In Transition (former exec/founder, exploring)
+   (22 profiles)
+
+  @karpathy (1.8M followers)
+    Bio: Building @EurekaLabsAI. Previously Director of AI @ Tesla, founding team @ OpenAI
+    Why: previously held senior role
+    Review note: Genuinely building something new — Eureka Labs AI. Left Tesla/OpenAI to start a new company. Despite massive following, this is a real new venture.
+
+  @erenbali (59.8K followers)
+    Bio: Cofounder/CEO of @monogram_ai. Previously founder/CEO of @carbonhealth and @udemy
+    Why: previously held senior role
+    Review note: Serial founder now building Monogram AI — a new AI startup after leaving Carbon Health and Udemy. Genuinely working on something new.
+
+  @apoorva_mehta (54.7K followers)
+    Bio: Previously: Founder/CEO @ Instacart
+    Why: previously held senior role
+    Review note: Former Instacart founder/CEO. Bio says 'Previously' — clearly in transition after leaving Instacart. Likely exploring or building something new.
+
+  @jeffiel (43.8K followers)
+    Bio: CEO and Co-founder of Inertia Enterprises. Ex-CEO and co-founder of Twilio. NYT bestselling author
+    Why: ex-founder/exec
+    Review note: Jeff Lawson — ex-CEO/co-founder of Twilio, now CEO and Co-founder of Inertia Enterprises. Genuinely building something new post-Twilio.
+
+  @NaveenGRao (36.4K followers)
+    Bio: CEO @unconvai. Former CEO MosaicML/Databricks & Nervana/IntelAI. Neuro + CS. I love building AI
+    Why: former senior title
+    Review note: Serial AI founder now CEO of Unconv AI — a new AI startup. Left Databricks/MosaicML to build something new. Genuinely in a new venture.
+
+  @samshank (18.7K followers)
+    Bio: Stand Insurance, a16z speedrun, Former CEO HotelTonight
+    Why: former senior title
+    Review note: Sam Shank — former CEO of HotelTonight, now building Stand Insurance (a16z speedrun participant). Genuinely building a new startup.
+
+  @jeffseibert (17.3K followers)
+    Bio: Automating accounting! CEO @Digits (https://t.co/cX6JQleZkU). Former Head of Consumer Products @Twitter
+    Why: former senior title
+    Review note: Jeff Seibert — CEO of Digits, an accounting automation startup. Left Twitter to build something new. Genuinely running a new startup.
+
+  @zsims (16.7K followers)
+    Bio: exploring what's next. angel investor. former co-founder and ceo of @codecademy
+    Why: former senior title
+    Review note: Zach Sims — former co-founder/CEO of Codecademy. Bio says 'exploring what's next' — genuinely in transition. Angel investing is secondary to being a founder exploring next steps.
+
+  @JoeFernandez (16.4K followers)
+    Bio: Building allUP. Previously cofounder and ceo of Joymode and Klout. Just trying to be useful
+    Why: previously held senior role
+    Review note: Joe Fernandez — serial founder now 'Building allUP'. Left Joymode/Klout to build a new venture. Genuinely working on something new.
+
+  @milichab (13.9K followers)
+    Bio: @cursor_ai, former CEO @skiffprivacy (acquired by @notionhq)
+    Why: former senior title
+    Review note: Andrew Milich — now at Cursor AI after Skiff Privacy was acquired by Notion. Post-acquisition, joined/building at Cursor which is a hot AI startup. Fits post-acquisition fresh start.
+
+  @michlimlim (10.8K followers)
+    Bio: Co-founder @tryflint. Hiring engineers. Previously engineer #1 and head of produ
+    Why: previously held senior role
+    Review note: Co-founder of @tryflint, actively hiring engineers — this is a new startup in building phase.
+
+  @heyreiwang (4.5K followers)
+    Bio: Co-founder @TheGrandWorld | Former CEO @DormRoomFund @firstround |f607 investor |
+    Why: former senior title
+    Review note: Co-founder of @TheGrandWorld — appears to be a new venture. Former CEO of Dorm Room Fund (First Round's student fund), now building something new.
+
+  @lee94josh (3.1K followers)
+    Bio: https://t.co/UjXDuja4Zh | prev head of @browsercompany productions
+    Why: previously held senior role
+    Review note: Left Browser Company, bio links to a new project URL. Appears to be working on something new post-departure.
+
+  @dennispilarinos (2.1K followers)
+    Bio: Software Entrepreneur. Founder & CEO https://t.co/rnM9OhMgRB. Prev: Founder & CE
+    Why: previously held senior role
+    Review note: Currently Founder & CEO of a company (linked in bio). Serial founder actively running a current venture.
+
+  @jonathansherry (1.8K followers)
+    Bio: founder, alium. co-founder and former coo, @cbinsights.
+    Why: former senior title
+    Review note: Founder of 'alium' — appears to be a new venture. Former co-founder/COO of CB Insights, now building something new.
+
+  @jaredsimon (1.4K followers)
+    Bio: Working on new things. Prev: co-founder, COO at HotelTonight, President at Curai
+    Why: previously held senior role
+    Review note: Explicitly says 'Working on new things.' Former co-founder/COO of HotelTonight, now in active transition to something new.
+
+  @shedd (1.2K followers)
+    Bio: Co-founder & CTO @RenoFiNow -- previously VP Product @Grubhub, co-founded @Zoome
+    Why: previously held senior role
+    Review note: Co-founder & CTO of RenoFi — this is a startup (home renovation financing). Active founder building a company.
+
+  @scottbecker (1.1K followers)
+    Bio: Co-founder, CBO @ Delve Therapeutics. Former VP Enterprise Products @ Schrodinge
+    Why: former senior title
+    Review note: Co-founder and CBO at Delve Therapeutics — appears to be a new biotech/therapeutics startup.
+
+  @TinaJiang20 (802 followers)
+    Bio: building @p0 | prev founder, early @faire_wholesale, @stanfordsymsys
+    Why: previously held senior role
+    Review note: Actively 'building @p0' — a new AI-powered web search/reasoning tools startup. Clear new venture.
+
+  @trucklos (662 followers)
+    Bio: Building @_hex_tech - Former VP Data Insights @flatironhealth. Also robotics of
+    Why: former senior title
+    Review note: Actively 'Building @_hex_tech' (Hex, a data science platform startup). Founder/early team building a new company.
+
+  @RileySoward (377 followers)
+    Bio: Cofounder Orbital. Previously early @nurobots, cofounder @CampusInsights, and ma
+    Why: previously held senior role
+    Review note: Cofounder of Orbital — appears to be a new venture. Serial founder building something new.
+
+  @jneshg (224 followers)
+    Bio: exploring ideas, prev: co-founder @getlaurel, products @goog
+    Why: previously held senior role
+    Review note: 'Exploring ideas' — in active transition/exploration phase. Former co-founder, previously at Google. Signals someone between ventures.
+
+--------------------------------------------------------------------------------
+
